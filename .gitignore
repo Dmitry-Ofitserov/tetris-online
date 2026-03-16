@@ -1,0 +1,18 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Build output
+out/
+target/
+*.class
+dependency-reduced-pom.xml
+
+# Manual dependency jars (Maven resolves these from pom.xml)
+lib/
+META-INF/
+sources.txt
+
+# Unrelated local material
+Gordeeva/
