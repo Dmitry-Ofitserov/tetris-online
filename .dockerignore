@@ -1,0 +1,10 @@
+.git
+.idea
+.vscode
+out
+target
+lib
+docs
+Gordeeva
+*.iml
+dependency-reduced-pom.xml
