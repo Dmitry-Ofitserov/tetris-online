@@ -75,7 +75,21 @@ JSON с разделением переводами строк поверх TCP,
 | Сборка | Maven, Shade plugin |
 | CI | GitHub Actions |
 
-## Как запустить
+## Запуск в Docker
+
+Compose поднимает базу данных и сервер одной командой:
+
+```bash
+docker compose up --build
+```
+
+PostgreSQL стартует как сервис db, схема создаётся из sql/create_tables.sql при первом запуске, сервер слушает порт 8888 на хосте. Клиенту нужен экран, поэтому он запускается на хосте как обычно:
+
+```bash
+java -jar target/TetrisOnline-1.0.jar
+```
+
+## Как запустить без Docker
 
 Понадобятся JDK 11+, Maven 3.6+ и PostgreSQL 12+.
 

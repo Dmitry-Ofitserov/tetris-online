@@ -75,7 +75,21 @@ Newline delimited JSON over TCP, both sides switch on the type field:
 | Build | Maven, Shade plugin |
 | CI | GitHub Actions |
 
-## How to run
+## Running with Docker
+
+Compose starts the database and the server with one command:
+
+```bash
+docker compose up --build
+```
+
+PostgreSQL runs as the db service, the schema is created from sql/create_tables.sql on first start, and the server listens on port 8888 on the host. The client is a Swing app and needs a screen, so it still runs on the host:
+
+```bash
+java -jar target/TetrisOnline-1.0.jar
+```
+
+## How to run without Docker
 
 You need JDK 11+, Maven 3.6+ and PostgreSQL 12+.
 
